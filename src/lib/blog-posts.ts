@@ -5,6 +5,51 @@ export const blogArchive = {
 
 export const blogPosts = [
   {
+    slug: "read-property-inspection-report-photo-location-dubai",
+    title: "How to read a property inspection finding with a photo and a location",
+    description: "Read a Dubai property inspection report by matching the photo, exact location, priority and follow-up owner. See a worked example from an apartment viewing.",
+    publishedAt: "2026-11-30",
+    image: "inspection/comprehensive-review",
+    imageAlt: "Halo property inspector checking the top of an interior wall",
+    eyebrow: "Reading your inspection report",
+    serviceLink: {
+      href: "/services/pre-purchase",
+      label: "pre-purchase property inspection in Dubai"
+    },
+    reference: {
+      href: "https://www.nachi.org/sop.htm",
+      label: "InterNACHI’s home inspection standards of practice"
+    },
+    relatedLink: {
+      intro: "If the report records recurring damp and the source needs a separate investigation, ask about",
+      href: "https://haloshield.ae/services/leak-detection-thermal-inspection-dubai/",
+      label: "Halo Shield’s leak detection and thermal inspection"
+    },
+    sections: [
+      {
+        heading: "Use the photo and location together",
+        paragraphs: [
+          "Read the finding number, the exact location and what the inspector observed before judging the photo. A close-up can show a mark well while telling you very little about which wall or fitting it belongs to. Ask for a wider photo or an agreed landmark if someone else needs to find it.",
+          "Look for words such as observed, tested and inaccessible. Those words help you work out what the inspector confirmed and what still needs a check."
+        ]
+      },
+      {
+        heading: "Walk through one example",
+        paragraphs: [
+          "Here is an illustrative entry. P07, guest bedroom, left side of the balcony doorway at skirting level. The wide photo shows the corner. The close-up shows staining and swollen skirting. The surface was dry during the visit. No opening or water test was carried out.",
+          "In this example, the priority is follow-up before agreeing the repair scope because the damage is visible and the route of any earlier moisture is unknown. Ask the seller for repair history and have building management confirm who can access the exterior. If the concern remains, the buyer can arrange a specialist review."
+        ]
+      },
+      {
+        heading: "Give each item an owner and a next step",
+        paragraphs: [
+          "Send the finding number and both photos to whoever can answer the next question. That might be the seller for history, building management for a shared area or the relevant specialist for an investigation. Keep the reply against the same number so the reason for the decision is easy to find later.",
+          "When comparing two properties, mark which issues are understood, which need a quote and which still need access. The cost conversation can then start with a clearer description of the work."
+        ]
+      }
+    ]
+  },
+  {
     slug: "questions-to-ask-seller-before-apartment-inspection-dubai",
     title: "What to ask a seller before booking an apartment inspection",
     description: "Ask these six questions before booking a Dubai apartment inspection. Confirm access, utilities, alterations, documents and who manages shared areas.",
