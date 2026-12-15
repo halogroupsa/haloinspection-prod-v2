@@ -16,6 +16,11 @@ const expected = [
   "/about",
   "/faq",
   "/blog",
+  "/blog/page/2",
+  "/blog/developer-defect-repairs-after-handover-dubai",
+  "/blog/dubai-rental-move-in-condition-record",
+  "/blog/home-still-warm-with-ac-running-dubai",
+  "/blog/check-renovation-before-final-payment-dubai",
   "/blog/villa-viewing-checklist-dubai",
   "/blog/property-snagging-before-handover-dubai",
   "/blog/inspect-a-vacant-apartment-before-buying-dubai",
@@ -80,7 +85,7 @@ const sitemap = await readFile(resolve(root, "sitemap.xml"), "utf8");
 const sitemapURLs = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
   (m) => m[1],
 );
-assert.equal(expected.length, 67);
+assert.equal(expected.length, 72);
 assert.equal(sitemapURLs.length, production ? expected.length : 0);
 for (const path of expected) {
   const html = await readFile(

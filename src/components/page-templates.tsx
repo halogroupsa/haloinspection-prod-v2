@@ -30,6 +30,7 @@ import {
 } from "./interactive";
 import { QuoteForm } from "./quote-form";
 import { PageSchema } from "@/lib/seo";
+import { guidesForService } from "@/lib/blog-posts";
 
 export function PageHero({
   eyebrow,
@@ -208,6 +209,7 @@ export function ServicePage({ service: s }: { service: Service }) {
       </section>
       {details ? <PropertyInspectionDetails details={details} /> : <Process />}
       <FAQSection title="Before you book." items={s.faqs} />
+      <ServiceGuides serviceSlug={s.slug} />
       <RelatedServices exclude={s.slug} />
       <CTA
         title={details ? `Book your ${s.name.toLowerCase()}` : "Make your next property decision with confidence."}
@@ -1002,5 +1004,27 @@ export function PartnershipPage({ slug }: { slug: string }) {
         href="/contact"
       />
     </>
+  );
+}
+
+// Short list of guides shown on a service page. Links point from the service page
+// to supporting articles (and each article links back), so the service page stays
+// the page that answers the commercial query.
+export function ServiceGuides({ serviceSlug }: { serviceSlug: string }) {
+  const guides = guidesForService(`/${serviceSlug}`).slice(0, 3);
+  if (!guides.length) return null;
+  return (
+    <section className="section service-guides">
+      <div className="container">
+        <div className="legal-copy guide-links">
+          <h2>Guides before you book</h2>
+          <ul>
+            {guides.map((p) => (
+              <li key={p.slug}><Link href={`/blog/${p.slug}`}>{p.title}</Link></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </section>
   );
 }

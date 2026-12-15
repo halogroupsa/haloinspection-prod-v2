@@ -2770,6 +2770,9 @@ summary::-webkit-details-marker {
   line-height: 2;
   color: var(--muted);
 }
+.section.service-guides {
+  padding-top: 0;
+}
 .legal-copy a {
   text-decoration: underline;
   text-underline-offset: 3px;

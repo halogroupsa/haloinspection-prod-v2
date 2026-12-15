@@ -1,14 +1,22 @@
 import type { MetadataRoute } from "next";
 import { allPaths, SITE_URL } from "@/lib/content";
 import { IS_PRODUCTION_SITE } from "@/lib/deployment";
-import { blogPosts } from "@/lib/blog-posts";
+import { blogPosts, postUpdatedAt } from "@/lib/blog-posts";
 export const dynamic = "force-static";
+const latestPostDate = blogPosts.map(postUpdatedAt).sort().at(-1);
+
+function blogDate(path: string) {
+  const post = blogPosts.find(({ slug }) => `/blog/${slug}` === path);
+  if (post) return postUpdatedAt(post);
+  return path === "/blog" || path.startsWith("/blog/page/") ? latestPostDate : undefined;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   if (!IS_PRODUCTION_SITE) return [];
   return allPaths.map((path) => ({
     url: `${SITE_URL}${path}`,
     lastModified: new Date(
-      blogPosts.find(({ slug }) => `/blog/${slug}` === path)?.publishedAt ??
+      blogDate(path) ??
         (path === "/" || path === "/inspection-tools" ? "2026-10-13" : "2026-10-12"),
     ),
     changeFrequency:

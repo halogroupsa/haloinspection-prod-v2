@@ -3,7 +3,217 @@ export const blogArchive = {
   description: "Practical guides for Dubai property buyers and owners preparing for an independent inspection.",
 };
 
+// Byline shown on every guide unless a post sets its own `author`.
+export const defaultAuthor = "Prayag";
+
 export const blogPosts = [
+  {
+    slug: "developer-defect-repairs-after-handover-dubai",
+    title: "After handover in Dubai: which defects the developer still has to repair",
+    description: "Find out which defects a Dubai developer must still fix after handover, how long each period runs and how to keep a defect log that gets repairs done.",
+    publishedAt: "2026-12-15",
+    image: "inspection/dlp-inspection",
+    imageAlt: "Inspector checking a fitting in a recently handed-over Dubai apartment",
+    eyebrow: "After handover",
+    serviceLink: { href: "/services/residential/dlp-inspection", label: "defects liability period inspection" },
+    alsoFor: ["/services/secondary-inspection", "/services/handover"],
+    reference: {
+      href: "https://www.mondaq.com/real-estate/1534412/understanding-developer-liability-for-maintenance-and-defect-costs-after-property-handover",
+      label: "this summary of developer liability under Dubai Law No. 6 of 2019"
+    },
+    sections: [
+      {
+        heading: "The short answer",
+        paragraphs: [
+          "Collecting the keys does not end the developer’s responsibility. Under Dubai Law No. 6 of 2019 on jointly owned property, the developer has to repair or replace defective mechanical, electrical, plumbing and sewerage installations for one year from the date the unit is handed over to you. Structural defects carry a much longer period of ten years, and that clock starts from the date the building received its completion certificate rather than your handover date.",
+          "Your sale and purchase agreement or the developer’s handover pack may add warranties of their own, for example on fitted kitchens or appliances. Read those documents alongside the law, and speak to a legal adviser if a claim is disputed. This guide is about the practical side: noticing problems early and recording them in a way the developer’s team can act on."
+        ]
+      },
+      {
+        heading: "What usually shows up in the first year",
+        paragraphs: [
+          "Many issues only appear once you live in a home. A shower that drained well on handover day can start to pool after a few weeks of daily use. An AC unit that seemed fine in March can drip onto the ceiling in August. Silicone pulls away, a door begins to drop on its hinges or a socket stops working.",
+          "Ask which category each item falls into before you report it. A leaking AC drain or a faulty socket sits comfortably within installations. A scratched worktop you did not mention at handover may depend on the warranty terms in your agreement. A crack that runs through a wall, rather than across the paint, is worth reporting promptly and describing carefully so the developer can decide whether a structural review is needed."
+        ]
+      },
+      {
+        heading: "Keep a defect log from the day you move in",
+        paragraphs: [
+          "A simple shared spreadsheet or notes file is enough. For each item, write the date you noticed it, the room and exact location, what you saw, a wide photo and a close-up, the date you reported it and the reference number you were given. Here is how two entries might look.",
+          "D04, 12 August, primary bathroom: water collecting at the far corner of the shower tray after use, photos 07 and 08, reported through the developer portal on 13 August, ticket 55120. D05, 20 August, living room: AC grille dripping during the afternoon, damp mark forming on the ceiling below, photo 09, reported 20 August, ticket 55187.",
+          "Report through the channel the developer names in its handover documents, and keep a copy of what you sent. When a technician visits, note the date and what they did. If the same item returns, add a new line that points back to the original reference instead of starting again."
+        ]
+      },
+      {
+        heading: "Book an independent check before the year runs out",
+        paragraphs: [
+          "Owners often realise in month eleven that they have only reported the obvious faults. Arranging a [defects liability period inspection](/services/residential/dlp-inspection) around months nine or ten gives you a full photographic record of accessible defects while there is still time to submit it and for the developer to respond.",
+          "Give the inspector your defect log so they can check the status of open items as well as look for new ones. Ask them to list anything they could not test, such as a balcony they could not reach or water that was isolated, so you know what still needs a look."
+        ]
+      },
+      {
+        heading: "Check the repairs, then close each item",
+        paragraphs: [
+          "When the developer reports an item as fixed, look at it under the same conditions that caused the problem. Run the shower for several minutes. Leave the AC on through a hot afternoon. If you would rather have a professional record, a [re-inspection of the original snag list](/services/secondary-inspection) compares each repair against the earlier photo and finding number.",
+          "Keep the closed items in the log rather than deleting them. If something similar happens after the one-year period, a dated history of earlier reports and repairs will help anyone who later reviews the problem."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "dubai-rental-move-in-condition-record",
+    title: "Moving into a Dubai rental: how to record the condition and protect your deposit",
+    description: "Record a Dubai rental's condition on move-in day with photos, meter readings and a signed note so a deposit discussion at move-out is based on evidence.",
+    publishedAt: "2026-12-15",
+    image: "inspection/pre-move-in",
+    imageAlt: "Inspector checking an empty apartment before a tenant moves in",
+    eyebrow: "Renting in Dubai",
+    serviceLink: { href: "/services/residential/pre-move-in", label: "pre-move-in inspection" },
+    alsoFor: ["/services/apartment"],
+    reference: {
+      href: "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(26)%20of%202007%20Regarding%20regulation%20between%20the%20lessor%20and%20the%20lessee.html",
+      label: "Dubai Law No. 26 of 2007 on landlord and tenant relations"
+    },
+    sections: [
+      {
+        heading: "Why the first day matters most",
+        paragraphs: [
+          "Dubai’s tenancy law lets a landlord take a security deposit to cover the upkeep of the property and says the deposit, or what remains of it, is refunded when the lease ends. It also asks the tenant to return the property in the condition it was received, apart from ordinary wear and tear. Both rules come back to the same question at move-out: what did the place look like when you arrived?",
+          "Memories fade over a year or two. A dated set of photos and notes taken before your furniture arrives is usually the clearest answer, and it helps the landlord as much as it helps you."
+        ]
+      },
+      {
+        heading: "Before you sign or collect the keys",
+        paragraphs: [
+          "Ask the landlord or agent whether they have a check-in report or photos from the last tenancy. Ask who handles maintenance, how to report a problem and whether any repairs are already planned. If the previous tenant has just moved out, ask whether the AC has been serviced and the apartment cleaned so you can see the surfaces properly."
+        ]
+      },
+      {
+        heading: "Walk the empty home with your phone",
+        paragraphs: [
+          "Go room by room in the same order every time. Take a wide photo from the doorway, then close-ups of anything that is marked, chipped, stained or not working. Say the room and the issue out loud if you are recording video. It saves guessing later.",
+          "Check the things people tend to forget. Open every wardrobe and kitchen cabinet. Run each tap and flush each toilet. Switch on the AC in every room and feel the airflow at the grille. Try the lights, sockets you can safely test with a phone charger, door locks, window catches and the balcony door. Photograph the electricity and water meter readings or note the account numbers your provider gives you.",
+          "Write a short list as you go. For example: bedroom 2, two screw holes and a scuff on the wall left of the window. Kitchen, oven door seal torn at the top corner. Guest bathroom, grout darkened along the base of the shower. Living room, AC grille loose on one side."
+        ]
+      },
+      {
+        heading: "Send it to the landlord within the first few days",
+        paragraphs: [
+          "Email the list and a link to the photos to the landlord or agent and ask them to confirm they have received it. You are not asking them to fix every scuff. You are agreeing a starting point. Ask separately for anything that affects daily use, such as a torn oven seal or a weak AC, to be repaired, and keep their reply.",
+          "If you want an independent record, a [pre-move-in inspection](/services/residential/pre-move-in) documents accessible defects in a photographic report before you unpack. It is also a sensible way to spot plumbing, AC or electrical issues that are easier to raise while the home is empty."
+        ]
+      },
+      {
+        heading: "Keep the record going until move-out",
+        paragraphs: [
+          "Report maintenance problems in writing and file the replies with your move-in photos. When you leave, repeat the same walk-through in the same order and compare it with the first set. If you and the landlord still disagree about a deduction, ask for an itemised list. Disputes that cannot be settled between the two parties go to Dubai’s Rental Disputes Centre, and a clear record from both ends of the tenancy is the kind of evidence that helps."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "home-still-warm-with-ac-running-dubai",
+    title: "Why a Dubai home can stay warm with the AC running, and what to check first",
+    description: "Find out why a Dubai apartment or villa stays warm with the AC on. Simple checks to do first, readings to note and when to call a technician or an inspector.",
+    publishedAt: "2026-12-15",
+    image: "inspection/energy-efficiency",
+    imageAlt: "Inspector using a thermal camera to check cooling in a Dubai home",
+    eyebrow: "Cooling and comfort",
+    serviceLink: { href: "/services/residential/energy-efficiency", label: "home energy efficiency inspection" },
+    alsoFor: ["/services/villa"],
+    reference: {
+      href: "https://gulfnews.com/uae/the-ac-is-working-but-your-home-is-still-hot-what-happens-in-uae-summers-health-risks-and-fixes-1.500548046",
+      label: "Gulf News on homes that stay hot in UAE summers"
+    },
+    relatedLink: {
+      intro: "If you notice damp patches or mould near AC units or ceilings, the moisture source may need its own investigation through",
+      href: "https://haloshield.ae/services/leak-detection-thermal-inspection-dubai/",
+      label: "Halo Shield’s leak detection and thermal inspection"
+    },
+    sections: [
+      {
+        heading: "Start by working out where the problem is",
+        paragraphs: [
+          "A home that never quite cools down is one of the most common complaints in a UAE summer. Before calling anyone, narrow it down. Is one room warm or the whole home? Is it worse in the afternoon? Did it start suddenly or creep up over a few weeks? The answers point to different causes.",
+          "One warm room often has a local reason, such as a blocked return grille, a unit that needs servicing or a large window that takes the full afternoon sun. A whole apartment that struggles, particularly in a tower on district cooling, may be worth raising with building management as well as your own maintenance company."
+        ]
+      },
+      {
+        heading: "Five quick checks you can do yourself",
+        paragraphs: [
+          "Check that the thermostat is set to cool rather than fan or auto, and that the fan speed is not on its lowest setting. Look at the return grille, the one that draws air in, and make sure a sofa, wardrobe or curtain is not blocking it. If your filters are easy to reach, see whether they are visibly dusty. Your maintenance contract may say how often they should be cleaned.",
+          "Close the doors and windows in the room you are trying to cool and feel around the frames for warm air on a hot day. Finally, look for water. Drips from an indoor unit, a stain spreading on the ceiling beside a grille or a damp smell in a cupboard can all mean the condensate is not draining properly. Turn the unit off and report it if you see water where it should not be."
+        ]
+      },
+      {
+        heading: "Write down what you notice",
+        paragraphs: [
+          "A short record makes the technician’s visit far more useful. Note the room, the time, the thermostat setting and how the air feels at the grille. If you have a simple thermometer, place it in each room at the same time of day and write down the readings. For example: 3pm, set to 22, living room 27, bedroom 1 24, bedroom 2 23. The living room has the west-facing glass and the readings suggest heat gain is part of the story, not only the AC.",
+          "Add photos of any water marks, the age and model on the indoor unit label if you can see it, and the date of the last service."
+        ]
+      },
+      {
+        heading: "Who to call, and when",
+        paragraphs: [
+          "If a unit has stopped cooling, is leaking or is making new noises, call your AC maintenance provider or building management first. They can check refrigerant, fans and drainage. If the system has been serviced and the home still feels uncomfortable, or you are buying and want to understand how a property performs, an [energy efficiency inspection](/services/residential/energy-efficiency) looks at cooling performance, air leakage indicators and signs of moisture or condensation in accessible areas.",
+          "Share your notes with whoever visits. A pattern of readings across rooms and times of day says more than a single complaint that the house is hot."
+        ]
+      }
+    ]
+  },
+  {
+    slug: "check-renovation-before-final-payment-dubai",
+    title: "Before the final renovation payment: a room-by-room walk-through for Dubai homes",
+    description: "Walk through a finished renovation in Dubai before the last payment. Check wet areas, joinery, electrics and AC, and collect the documents you'll need later.",
+    publishedAt: "2026-12-15",
+    image: "inspection/post-renovation",
+    imageAlt: "Inspector reviewing finishes in a newly renovated room",
+    eyebrow: "After a renovation",
+    serviceLink: { href: "/services/residential/post-renovation", label: "post-renovation inspection" },
+    alsoFor: [],
+    reference: { href: "https://www.nachi.org/sop.htm", label: "InterNACHI’s home inspection standards of practice" },
+    relatedLink: {
+      intro: "Planning the next phase of work? Share your findings with the",
+      href: "https://halo.ae/services/apartment-renovation-dubai",
+      label: "Halo Interiors renovation team"
+    },
+    sections: [
+      {
+        heading: "Agree how the final check will work",
+        paragraphs: [
+          "The last payment is usually the moment you have the most influence over the finish. Before the contractor says the job is done, agree a date for a joint walk-through, how the snag list will be shared and how long the team has to complete it. Check your contract for any amount held back until snags are cleared and follow what it says.",
+          "Take the signed scope, drawings and any finish samples with you. It is much easier to discuss a tile or a handle when the agreed version is in your hand."
+        ]
+      },
+      {
+        heading: "Bathrooms and kitchens deserve the most time",
+        paragraphs: [
+          "Wet areas are where small faults turn into bigger problems later. Run every tap hot and cold for a few minutes. Fill and drain the basin and watch the shower floor drain while the water runs. Look along the silicone at the bath, shower screen and worktop for gaps. Open the cabinet under the sink with the tap running and check for drips at the connections.",
+          "In the kitchen, open and close every drawer and door, check that the doors line up and the soft-close works, and look at the worktop joins and edges. Switch on the extractor and appliances that were part of the job."
+        ]
+      },
+      {
+        heading: "Walls, floors, doors and electrics",
+        paragraphs: [
+          "Look at walls and ceilings with the lights on and again with daylight across them, because uneven paint and patched areas show up at a low angle. Walk the floor and note any tiles that rock, joints that are not filled or edges that are lifted. Open every door and window fully and close it gently. It should not rub, drop or need force.",
+          "Switch every light on and off and note any switch or socket that is loose or not level. Ask the contractor to show you the distribution board and confirm that the circuits are labelled. If the AC grilles or units were removed during the work, run the cooling in each room and check that the grilles are refitted and the ceiling around them is clean and intact."
+        ]
+      },
+      {
+        heading: "Write the snag list so it can be closed",
+        paragraphs: [
+          "Number each item and give its room, location and a photo. For example: R01, ensuite, gap in silicone at the left end of the shower screen. R02, kitchen, top drawer beside the hob closes unevenly. R03, hallway, paint missing behind the door stop. Ask the contractor to mark items done against the same numbers.",
+          "If you would like an independent record, a [post-renovation inspection](/services/residential/post-renovation) checks the accessible work and gives you a photographic report to share with your contractor before you sign off."
+        ]
+      },
+      {
+        heading: "Collect the paperwork before you pay",
+        paragraphs: [
+          "Ask for copies of the approvals your building or community required, product warranties, appliance manuals and any updated drawings that show where pipes and cables now run. Store them with the snag list and the final invoice. If you sell the property later, or something needs repairing, that folder will save a lot of searching."
+        ]
+      }
+    ]
+  },
   {
     slug: "read-property-inspection-report-photo-location-dubai",
     title: "How to read a property inspection finding with a photo and a location",
@@ -16,6 +226,7 @@ export const blogPosts = [
       href: "/services/pre-purchase",
       label: "pre-purchase property inspection in Dubai"
     },
+    alsoFor: ["/services/apartment", "/services/villa", "/services/handover"],
     reference: {
       href: "https://www.nachi.org/sop.htm",
       label: "InterNACHI’s home inspection standards of practice"
@@ -58,6 +269,7 @@ export const blogPosts = [
     imageAlt: "Halo inspector looking at the frame of a glazed apartment door",
     eyebrow: "Pre-purchase inspection",
     serviceLink: { href: "/services/apartment", label: "apartment inspection in Dubai" },
+    alsoFor: ["/services/pre-purchase"],
     reference: { href: "https://www.nachi.org/sop.htm", label: "InterNACHI’s home inspection standards of practice" },
     relatedLink: {
       intro: "If you are buying with a remodel in mind, give the inspection findings and alteration records to the",
@@ -112,6 +324,7 @@ export const blogPosts = [
     imageAlt: "Property inspector reviewing findings on a tablet with a buyer inside a home",
     eyebrow: "Pre-purchase inspection",
     serviceLink: { href: "/services/apartment", label: "apartment inspection in Dubai" },
+    alsoFor: ["/services/pre-purchase"],
     reference: { href: "https://www.nachi.org/sop.htm", label: "InterNACHI’s home inspection standards of practice" },
     sections: [
       {
@@ -148,6 +361,7 @@ export const blogPosts = [
       href: "/services/handover",
       label: "handover and snagging inspection"
     },
+    alsoFor: ["/services/residential/handover", "/services/residential/snagging-defect"],
     reference: {
       href: "https://www.ecm.ae/wp-content/uploads/2023/06/Handover-Factsheet.pdf",
       label: "Emaar’s example handover factsheet"
@@ -199,6 +413,7 @@ export const blogPosts = [
     imageAlt: "Inspector examining an exterior wall and drain at a Dubai villa",
     eyebrow: "Pre-purchase guide",
     serviceLink: { href: "/services/pre-purchase", label: "pre-purchase property inspection" },
+    alsoFor: ["/services/villa"],
     reference: { href: "https://www.nachi.org/sop.htm", label: "the InterNACHI standards of practice" },
     sections: [
       {
@@ -234,3 +449,20 @@ export const blogPosts = [
 ] as const;
 
 export type BlogPost = (typeof blogPosts)[number];
+
+export function postAuthor(post: BlogPost): string {
+  return "author" in post ? (post.author as string) : defaultAuthor;
+}
+
+export function postUpdatedAt(post: BlogPost): string {
+  return "updatedAt" in post ? (post.updatedAt as string) : post.publishedAt;
+}
+
+// Guides that support a service page, newest first. A guide belongs to the
+// service in its closing link and to any extra services listed in alsoFor.
+export function guidesForService(href: string, excludeSlug?: string): BlogPost[] {
+  return blogPosts
+    .filter((post) => post.slug !== excludeSlug)
+    .filter((post) => post.serviceLink.href === href || (post.alsoFor as readonly string[]).includes(href))
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+}
