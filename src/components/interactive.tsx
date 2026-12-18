@@ -130,9 +130,9 @@ export function InspectionExplorer() {
           </ul>
           <Link
             className="text-link"
-            href="/services/residential/snagging-defect"
+            href="/services/handover"
           >
-            Explore snagging & defect detection
+            Explore property snagging
             <Icon name="arrow" />
           </Link>
         </div>

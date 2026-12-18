@@ -70,6 +70,12 @@ export function BusinessSchema() {
               addressLocality: "Dubai",
               addressCountry: "AE",
             },
+            geo: {
+              "@type": "GeoCoordinates",
+              latitude: BUSINESS.geo.latitude,
+              longitude: BUSINESS.geo.longitude,
+            },
+            hasMap: BUSINESS.googleProfile,
             areaServed: [
               "Dubai",
               "Abu Dhabi",
@@ -79,14 +85,26 @@ export function BusinessSchema() {
               "Ras Al Khaimah",
               "Umm Al Quwain",
             ],
-            sameAs: [BUSINESS.instagram, BUSINESS.facebook],
+            sameAs: [BUSINESS.instagram, BUSINESS.facebook, BUSINESS.googleProfile],
+            hasOfferCatalog: {
+              "@type": "OfferCatalog",
+              name: "Property inspection and snagging services",
+              itemListElement: services.map((s) => ({
+                "@type": "Offer",
+                itemOffered: {
+                  "@type": "Service",
+                  name: s.name,
+                  url: `${SITE_URL}/${s.slug}`,
+                },
+              })),
+            },
           },
           {
             "@type": "WebSite",
             "@id": `${SITE_URL}/#website`,
             url: SITE_URL,
             name: BUSINESS.name,
-            inLanguage: "en",
+            inLanguage: "en-AE",
             publisher: { "@id": `${SITE_URL}/#business` },
           },
         ],
@@ -99,11 +117,14 @@ export function PageSchema({
   name,
   faqs,
   service = false,
+  area,
 }: {
   path: string;
   name: string;
   faqs?: FAQ[];
   service?: boolean;
+  /** Place a location page serves; defaults to the whole UAE. */
+  area?: string;
 }) {
   const pieces = path.split("/").filter(Boolean);
   const items = [{ name: "Home", item: `${SITE_URL}/` }];
@@ -131,7 +152,7 @@ export function PageSchema({
       description: pageInfo(path).description,
       isPartOf: { "@id": `${SITE_URL}/#website` },
       about: { "@id": `${SITE_URL}/#business` },
-      inLanguage: "en",
+      inLanguage: "en-AE",
     },
     {
       "@type": "BreadcrumbList",
@@ -151,7 +172,9 @@ export function PageSchema({
       url: `${SITE_URL}${path}`,
       serviceType: "Property inspection and snagging",
       provider: { "@id": `${SITE_URL}/#business` },
-      areaServed: { "@type": "Country", name: "United Arab Emirates" },
+      areaServed: area
+        ? { "@type": "Place", name: `${area}, United Arab Emirates` }
+        : { "@type": "Country", name: "United Arab Emirates" },
     });
   if (faqs?.length)
     graph.push({

@@ -8,8 +8,8 @@
 /services/post-renovation/ /services/residential/post-renovation 301
 /services/pre-move-in /services/residential/pre-move-in 301
 /services/pre-move-in/ /services/residential/pre-move-in 301
-/services/snagging-defect /services/residential/snagging-defect 301
-/services/snagging-defect/ /services/residential/snagging-defect 301
+/services/snagging-defect /services/handover 301
+/services/snagging-defect/ /services/handover 301
 /services/energy-efficiency /services/residential/energy-efficiency 301
 /services/energy-efficiency/ /services/residential/energy-efficiency 301
 /services/commercial-maintenance /services/commercial/maintenance 301
@@ -26,6 +26,14 @@
 /services/commercial/hotel-inspection/ /services/hotel 301
 /services/commercial/developer-services /services/developer 301
 /services/commercial/developer-services/ /services/developer 301
+/services/residential/handover /services/handover 301
+/services/residential/handover/ /services/handover 301
+/services/residential/snagging-defect /services/handover 301
+/services/residential/snagging-defect/ /services/handover 301
+/services/residential/pre-purchase /services/pre-purchase 301
+/services/residential/pre-purchase/ /services/pre-purchase 301
+/services/residential/pre-listing /services/pre-listing 301
+/services/residential/pre-listing/ /services/pre-listing 301
 
 # Original image URLs retained with permanent redirects to optimized assets.
 /lovable-uploads/2017903.jpg /images/existing/2017903.webp 301

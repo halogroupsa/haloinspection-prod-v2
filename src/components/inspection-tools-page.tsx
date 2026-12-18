@@ -14,7 +14,8 @@ export function InspectionToolsPage() {
       <PageSchema path="/inspection-tools" name="Inspection tools" />
       <PageHero
         eyebrow="INSIDE THE INSPECTOR’S KIT"
-        title="The tools behind a closer look."
+        title="Property inspection tools & equipment"
+        tagline="The tools behind a closer look."
         text="Explore the equipment that supports Halo’s property inspections, from moisture and airflow readings to photographs of hard-to-reach areas. Each tool adds context to an expert visual assessment."
         breadcrumbs={[{ name: "Inspection tools" }]}
         cta="Explore the equipment"

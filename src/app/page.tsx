@@ -12,10 +12,11 @@ import {
   MediaStrip,
   pressMentions,
   Process,
+  RatingStars,
   ReviewBadge,
   TrustStrip,
 } from "@/components/shared";
-import { generalFAQs, services, locations } from "@/lib/content";
+import { BUSINESS, generalFAQs, services, locations } from "@/lib/content";
 import { JsonLd, metadataFor } from "@/lib/seo";
 
 export const metadata = metadataFor("/");
@@ -47,16 +48,14 @@ export default function Home() {
           <div className="hero-copy">
             <Eyebrow>PROPERTY INSPECTION & SNAGGING · DUBAI, UAE</Eyebrow>
             <h1>
-              Property inspection.
-              <br />
-              Before your
-              <br />
-              <span>next move.</span>
+              Property inspection & snagging company <span>in Dubai.</span>
             </h1>
+            <p className="hero-tagline">Before your next move.</p>
             <p>
-              Independent property inspections by certified engineers. We check
-              the details, document defects and give you clarity before handover,
-              purchase or moving in.
+              Halo Property Inspection is an independent property inspection
+              and snagging company in Dubai. Our certified engineers check the
+              details, document defects and give you a clear home inspection
+              report before handover, purchase or moving in.
             </p>
             <div className="hero-actions">
               <Link href="/quote" className="button button-dark">
@@ -69,23 +68,16 @@ export default function Home() {
               </a>
             </div>
             <div className="hero-ratings">
-              {[
-                { score: "4.9", source: "Google Reviews", count: "150+" },
-                { score: "4.8", source: "Trustpilot", count: "100+" },
-              ].map((r) => (
-                <div className="hero-rating" key={r.source}>
-                  <span
-                    className="stars"
-                    aria-label={`${r.score} out of 5 stars`}
-                  >
-                    ★★★★★
-                  </span>
-                  <strong>
-                    {r.score} on {r.source}
-                  </strong>
-                  <span>Based on {r.count} reviews</span>
-                </div>
-              ))}
+              <a
+                className="hero-rating"
+                href={BUSINESS.googleProfile}
+                target="_blank"
+                rel="noopener"
+              >
+                <RatingStars rating={BUSINESS.googleRating} />
+                <strong>{BUSINESS.googleRating} on Google Reviews</strong>
+                <span>Based on {BUSINESS.googleReviewCount} reviews</span>
+              </a>
             </div>
             <div className="hero-press">
               <span className="tiny-label">AS FEATURED IN</span>
@@ -360,11 +352,6 @@ export default function Home() {
             </div>
             <div className="review-ratings">
               <ReviewBadge />
-              <div className="trustpilot-rating">
-                <Icon name="star" />
-                <strong>4.8</strong>
-                <span>Trustpilot · 100+ reviews</span>
-              </div>
             </div>
           </div>
           <div className="testimonials-grid">

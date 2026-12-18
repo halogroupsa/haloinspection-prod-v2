@@ -15,6 +15,12 @@ export const BUSINESS = {
   map: "https://www.google.com/maps/search/?api=1&query=46MH%2BG9J%20Al%20Quoz%20Dubai",
   instagram: "https://www.instagram.com/halo_property_inspection",
   facebook: "https://www.facebook.com/profile.php?id=61556260847766",
+  // Google Business Profile, checked 18 Dec 2026. Update the rating and count
+  // from the listing; never show a figure the listing does not show.
+  googleProfile: "https://maps.google.com/?cid=813628275313511715",
+  googleRating: "4.5",
+  googleReviewCount: 17,
+  geo: { latitude: 25.1340439, longitude: 55.2276775 },
 };
 
 export function propertyQuoteHref(slug: string) {
@@ -29,6 +35,8 @@ export type Service = {
   category: "Residential" | "Commercial";
   eyebrow: string;
   headline: string;
+  /** Short line shown under the H1; the H1 itself names the service. */
+  tagline?: string;
   seoTitle?: string;
   description: string;
   image: string;
@@ -110,7 +118,9 @@ export const services: Service[] = [
     shortName: "Pre-purchase",
     category: "Residential",
     eyebrow: "BUY WITH YOUR EYES OPEN",
-    headline: "Love the property. Know the condition.",
+    headline: "Pre-purchase property inspection in Dubai",
+    tagline: "Love the property. Know the condition.",
+    seoTitle: "Pre-Purchase Property Inspection in Dubai | Resale Homes",
     description:
       "Independent pre-purchase property inspections in Dubai and across the UAE. Understand visible defects, MEP condition and repair priorities before buying.",
     image: "inspection/pre-purchase",
@@ -118,15 +128,21 @@ export const services: Service[] = [
     intro:
       "A viewing shows you the potential. A pre-purchase inspection helps you understand what you are taking on.",
     paragraphs: [
-      "Before committing to a resale apartment or villa, get an independent assessment of the accessible property. We look beyond presentation to the condition of finishes, doors, windows, plumbing, electrical fittings and air conditioning.",
-      "The report helps you ask informed questions, discuss identified issues with the seller and plan repairs. Where specialist investigation is needed, we explain the limitation and the recommended next step.",
+      "Halo Property Inspection is an independent property inspection company in Dubai. Before you commit to a resale apartment or villa, we assess the accessible property and look beyond presentation to the condition of finishes, doors, windows, plumbing, electrical fittings and air conditioning.",
+      "Share concerns from your viewing so the inspector can give them particular attention. The report helps you ask informed questions, discuss identified issues with the seller and plan repairs. Where an issue needs intrusive investigation or a specialist, the report names that next step rather than guessing at concealed conditions.",
     ],
     ideal: [
-      "Buyers considering a resale property",
+      "Buyers considering a resale apartment or villa",
+      "First-time buyers and families purchasing a home",
       "Investors comparing property condition",
       "Owners planning repair budgets",
     ],
     faqs: [
+      {
+        question: "What is a pre-purchase property inspection?",
+        answer:
+          "A pre-purchase inspection is an independent, non-invasive check of a resale property before you complete the purchase. An inspector reviews the accessible finishes, doors, windows, plumbing, electrical fittings and air conditioning, and records visible defects with photographs and locations, so you can raise them with the seller or plan repairs.",
+      },
       {
         question: "When should I arrange a pre-purchase inspection?",
         answer:
@@ -141,7 +157,9 @@ export const services: Service[] = [
     shortName: "Handover",
     category: "Residential",
     eyebrow: "BEFORE YOU ACCEPT THE KEYS",
-    headline: "A new home deserves a proper once-over.",
+    headline: "Property snagging & handover inspection in Dubai",
+    tagline: "A new home deserves a proper once-over.",
+    seoTitle: "Property Snagging in Dubai | Handover Inspection | Halo",
     description:
       "New-build handover and property snagging inspections in Dubai and the UAE. Get a clear photographic defect report before accepting your new apartment or villa.",
     image: "inspection/handover",
@@ -149,15 +167,22 @@ export const services: Service[] = [
     intro:
       "Make your handover about moving forward, with a clear record of the work that still needs attention.",
     paragraphs: [
-      "New construction can contain installation problems and unfinished details. Halo checks accessible areas of your new property, from tile finishes and joinery to AC performance and plumbing operation.",
-      "We document the findings in an organised snagging report for your developer. Once rectification is completed, a secondary inspection can check the recorded items again.",
+      "Halo Property Inspection is an independent snagging company in Dubai. New construction can contain installation problems and unfinished details, so we check the accessible areas of your new apartment, townhouse or villa room by room, from tile finishes and joinery to AC performance and plumbing operation.",
+      "We combine careful visual inspection with appropriate non-invasive tools. Finish defects, moisture indicators, poorly operating fittings and accessible system concerns are recorded with their locations and photographs in an organised snagging report for your developer.",
+      "Bring the report into your handover conversation. Once rectification is completed, a secondary inspection can check the recorded items again. Where an observation points to a concealed problem, the report recommends further investigation rather than claiming an inaccessible area has been checked.",
     ],
     ideal: [
       "Off-plan apartment handovers",
-      "New villa completions",
+      "New villa and townhouse completions",
+      "Remote owners arranging a handover",
       "Owners managing developer rectification",
     ],
     faqs: [
+      {
+        question: "What is a snagging inspection?",
+        answer:
+          "A snagging inspection is a systematic check of a new property for visible defects, unfinished work and installation problems before you accept handover. The inspector records each snag with a photograph and its location, and the report becomes the list you ask your developer to fix.",
+      },
       {
         question: "Can you inspect before my developer handover?",
         answer:
@@ -177,7 +202,8 @@ export const services: Service[] = [
     shortName: "Pre-listing",
     category: "Residential",
     eyebrow: "PUT YOUR BEST PROPERTY FORWARD",
-    headline: "Know what to fix. Before it goes on the market.",
+    headline: "Pre-listing property inspection in Dubai",
+    tagline: "Know what to fix. Before it goes on the market.",
     description:
       "Pre-listing inspections for UAE property sellers. Identify maintenance and presentation issues before marketing your apartment or villa.",
     image: "inspection/pre-listing",
@@ -186,34 +212,13 @@ export const services: Service[] = [
       "A clearer picture of your property's condition can make preparing for sale more straightforward.",
     paragraphs: [
       "Selling a property is easier when you understand the issues a buyer may notice. Our pre-listing assessment identifies accessible defects, maintenance concerns and workmanship problems so you can decide what to address before viewings.",
-      "The report supports practical conversations with your agent and contractors. It does not replace a buyer's independent inspection, but it gives you a useful starting point for repairs and disclosure.",
+      "Use the findings to brief tradespeople and your selling agent. The report can help distinguish a small presentation fix from an issue that warrants further investigation before marketing. It does not replace a buyer's independent inspection, but it gives you a useful starting point for repairs and disclosure.",
     ],
     ideal: [
-      "Owners preparing to sell",
+      "Owners and families preparing to sell",
       "Agents helping clients get market-ready",
+      "Homes being prepared for photography",
       "Investors planning light refurbishment",
-    ],
-  }),
-  service({
-    slug: "services/residential/handover",
-    name: "Residential handover inspection",
-    shortName: "Residential handover",
-    category: "Residential",
-    eyebrow: "A CAREFUL START TO HOMEOWNERSHIP",
-    headline: "Your home is new. Our attention is thorough.",
-    description:
-      "Residential handover inspections for new apartments, townhouses and villas in the UAE. Check finishes, fixtures and accessible systems before moving in.",
-    image: "inspection/residential-handover",
-    imageAlt: "Inspector checking newly installed kitchen cabinetry at residential handover",
-    intro: "An inspection shaped around the spaces you will live in every day.",
-    paragraphs: [
-      "For homeowners receiving a new apartment, townhouse or villa, we inspect rooms systematically and record defects with their locations. Kitchens, bathrooms, balconies, storage and living spaces each receive attention appropriate to the property.",
-      "Bring the inspection report into your handover conversation. Clear photographs and descriptions help you track developer rectification, and a follow-up visit can verify the listed work.",
-    ],
-    ideal: [
-      "First-time homeowners",
-      "Families receiving a new-build home",
-      "Remote owners arranging a handover",
     ],
   }),
   service({
@@ -225,7 +230,7 @@ export const services: Service[] = [
     headline: "Apartment snagging & inspection in Dubai",
     seoTitle: "Apartment Snagging & Inspection in Dubai | Halo",
     description:
-      "Book an apartment inspection in Dubai or across the UAE. See what Halo checks in your unit and private balcony, how to arrange access and what your photo report includes.",
+      "Book an apartment inspection in Dubai or the UAE. See what Halo checks in your unit and balcony, how to arrange access and what your photo report includes.",
     image: "apartment",
     imageAlt: "Property inspector measuring airflow at an apartment air conditioning grille",
     intro:
@@ -282,7 +287,7 @@ export const services: Service[] = [
     headline: "Villa snagging & inspection in Dubai",
     seoTitle: "Villa Snagging & Inspection in Dubai | Halo",
     description:
-      "Book a villa or townhouse inspection in Dubai or across the UAE. See what Halo checks indoors and out, what access to arrange and what your photo report includes.",
+      "Book a villa or townhouse inspection in Dubai or the UAE. See what Halo checks indoors and out, what access to arrange and what your photo report includes.",
     image: "inspection/villa",
     imageAlt: "Inspector checking an exterior wall and terrace drainage at a villa",
     intro:
@@ -336,7 +341,9 @@ export const services: Service[] = [
     shortName: "DLP inspection",
     category: "Residential",
     eyebrow: "BEFORE THE DEADLINE",
-    headline: "Catch developing defects. While there is time.",
+    headline: "Defects liability period (DLP) inspection in Dubai",
+    tagline: "Catch developing defects. While there is time.",
+    seoTitle: "DLP Inspection in Dubai | Defects Liability Period | Halo",
     description:
       "DLP inspections for UAE homeowners before their defects liability period expires. Document developing issues for discussion with the developer.",
     image: "inspection/dlp-inspection",
@@ -352,6 +359,14 @@ export const services: Service[] = [
       "Homes showing defects after occupation",
       "Owners tracking recurring developer repairs",
     ],
+    faqs: [
+      {
+        question: "What is a DLP inspection?",
+        answer:
+          "A defects liability period (DLP) inspection checks a property for defects that have appeared since handover, before the developer's defects liability period ends. The inspector records issues such as recurring moisture, cracks, poorly performing AC and faulty fittings, so you can submit a documented list to the developer while it is still responsible for repairs.",
+      },
+      ...baseFAQs,
+    ],
   }),
   service({
     slug: "services/residential/energy-efficiency",
@@ -359,7 +374,8 @@ export const services: Service[] = [
     shortName: "Energy efficiency",
     category: "Residential",
     eyebrow: "A MORE COMFORTABLE HOME",
-    headline: "Understand where comfort gets lost.",
+    headline: "Home energy efficiency inspection in Dubai",
+    tagline: "Understand where comfort gets lost.",
     description:
       "Residential energy efficiency inspections in Dubai and the UAE. Assess accessible AC performance, air leakage indicators and building-envelope concerns.",
     image: "inspection/energy-efficiency",
@@ -400,7 +416,8 @@ export const services: Service[] = [
     shortName: "Post-renovation",
     category: "Residential",
     eyebrow: "THE FINAL DETAIL MATTERS",
-    headline: "Check the work. Enjoy the transformation.",
+    headline: "Post-renovation inspection in Dubai",
+    tagline: "Check the work. Enjoy the transformation.",
     description:
       "Post-renovation property inspections in Dubai and the UAE. Review accessible workmanship, finishes, fittings and systems after refurbishment.",
     image: "inspection/post-renovation",
@@ -418,35 +435,13 @@ export const services: Service[] = [
     ],
   }),
   service({
-    slug: "services/residential/pre-listing",
-    name: "Residential pre-listing inspection",
-    shortName: "Home seller checks",
-    category: "Residential",
-    eyebrow: "GET YOUR HOME READY FOR VIEWINGS",
-    headline: "A more prepared home. A clearer sale.",
-    description:
-      "Residential pre-listing inspections in Dubai. Help prepare an apartment, townhouse or villa for sale with an independent condition report.",
-    image: "inspection/residential-pre-listing",
-    imageAlt: "Inspector checking a kitchen tap and sink before a home is listed for sale",
-    intro:
-      "Prioritise the issues in your home before prospective buyers arrive.",
-    paragraphs: [
-      "This homeowner-focused assessment checks the everyday condition of your apartment or villa. We document visible repair needs, finish defects and operation issues so you can make a practical preparation list before listing.",
-      "Use the findings to brief tradespeople and your selling agent. The report can help distinguish a small presentation fix from an issue that warrants further investigation before marketing.",
-    ],
-    ideal: [
-      "Families selling their home",
-      "Owners prioritising pre-sale repairs",
-      "Homes being prepared for photography",
-    ],
-  }),
-  service({
     slug: "services/residential/pre-move-in",
     name: "Pre-move-in inspection",
     shortName: "Pre-move-in",
     category: "Residential",
     eyebrow: "SETTLE IN WITH FEWER SURPRISES",
-    headline: "Before the boxes. Check the basics.",
+    headline: "Pre-move-in inspection in Dubai",
+    tagline: "Before the boxes. Check the basics.",
     description:
       "Pre-move-in inspections for UAE homes. Document visible condition and check accessible AC, plumbing, electrical fittings and everyday fixtures.",
     image: "inspection/pre-move-in",
@@ -464,35 +459,14 @@ export const services: Service[] = [
     ],
   }),
   service({
-    slug: "services/residential/pre-purchase",
-    name: "Residential pre-purchase inspection",
-    shortName: "Home buyer checks",
-    category: "Residential",
-    eyebrow: "A HOME IS A PERSONAL DECISION",
-    headline: "Picture your life here. Understand the property first.",
-    description:
-      "Residential pre-purchase inspections for home buyers in Dubai and the UAE. Review apartment and villa condition before completing a purchase.",
-    image: "inspection/residential-pre-purchase",
-    imageAlt: "Inspector discussing recorded home inspection findings with a prospective buyer",
-    intro:
-      "A home buyer's inspection focused on the rooms, fittings and systems your family will rely on.",
-    paragraphs: [
-      "We inspect the accessible condition of a potential home and explain the findings in clear language. An assessment of bathrooms, kitchens, AC, windows, finishes and visible external features helps you look beyond staging and fresh paint.",
-      "Share concerns from your viewing so the inspector can give them particular attention. If an issue needs intrusive investigation or a specialist, the report identifies that next step rather than guessing at concealed conditions.",
-    ],
-    ideal: [
-      "Families purchasing a home",
-      "First-time property buyers",
-      "Buyers comparing apartments and villas",
-    ],
-  }),
-  service({
     slug: "services/secondary-inspection",
     name: "Secondary & re-inspection",
     shortName: "Re-inspection",
     category: "Residential",
     eyebrow: "CLOSE THE LOOP",
-    headline: "Reported. Repaired. Rechecked.",
+    headline: "Re-inspection & de-snagging in Dubai",
+    tagline: "Reported. Repaired. Rechecked.",
+    seoTitle: "Re-Inspection & De-Snagging in Dubai | Halo",
     description:
       "Secondary property inspections in Dubai and the UAE. Revisit a snagging report and check the condition of developer or contractor rectification work.",
     image: "inspection/secondary-inspection",
@@ -528,35 +502,14 @@ export const services: Service[] = [
     ],
   }),
   service({
-    slug: "services/residential/snagging-defect",
-    name: "Snagging & defect detection",
-    shortName: "Snagging & defects",
-    category: "Residential",
-    eyebrow: "LOOK A LITTLE CLOSER",
-    headline: "Find the small things. Flag the important things.",
-    description:
-      "Property snagging and defect detection in Dubai and the UAE. Identify visible defects and signs of moisture, installation and workmanship problems.",
-    image: "inspection/snagging-defect",
-    imageAlt: "Inspector documenting a chipped floor tile during a snagging inspection",
-    intro:
-      "A systematic inspection turns scattered concerns into a clear, actionable record.",
-    paragraphs: [
-      "We combine careful visual inspection with appropriate non-invasive tools to check accessible areas of your property. Finish defects, moisture indicators, poorly operating fittings and accessible system concerns are recorded room by room.",
-      "Each finding includes its location and relevant photographs. Where an observation points to a concealed problem, the recommendation can include further investigation rather than a claim that an inaccessible area has been checked.",
-    ],
-    ideal: [
-      "New homes with visible snags",
-      "Occupied properties with recurring problems",
-      "Owners needing an independent defect record",
-    ],
-  }),
-  service({
     slug: "services/commercial/commercial-inspection",
     name: "Commercial property inspection",
     shortName: "Commercial spaces",
     category: "Commercial",
     eyebrow: "CONFIDENCE FOR YOUR NEXT BUSINESS MOVE",
-    headline: "A better space for your business starts here.",
+    headline: "Commercial property inspection in Dubai & the UAE",
+    tagline: "A better space for your business starts here.",
+    seoTitle: "Commercial Property Inspection in Dubai & UAE | Halo",
     description:
       "Commercial property inspections in Dubai and the UAE. Independent condition assessments of offices, retail units and accessible building services.",
     image: "commercial",
@@ -564,13 +517,21 @@ export const services: Service[] = [
     intro:
       "Understand the condition of a commercial space before committing to it or putting it into operation.",
     paragraphs: [
-      "Halo assesses accessible commercial interiors, finishes, fittings and relevant building services within an agreed scope. The inspection can support a lease decision, an acquisition or a handover of an office or retail unit.",
+      "Halo Property Inspection is an independent commercial property inspection company in Dubai. We assess accessible commercial interiors, finishes, fittings and relevant building services within an agreed scope. The inspection can support a lease decision, an acquisition or a handover of an office or retail unit.",
       "Share the intended use, fit-out condition and building access requirements when requesting your quote. Specialist systems, statutory approvals and intrusive testing require specific arrangements beyond a general condition inspection.",
     ],
     ideal: [
       "Office and retail tenants",
       "Commercial investors",
       "Businesses receiving a fitted-out unit",
+    ],
+    faqs: [
+      {
+        question: "What is a commercial property inspection?",
+        answer:
+          "A commercial property inspection is an independent condition assessment of an office, retail unit or other business space within an agreed scope. It covers accessible interiors, finishes, fittings and relevant building services, and records visible defects with photographs, to support a lease, purchase or fit-out handover decision.",
+      },
+      ...baseFAQs,
     ],
   }),
   service({
@@ -579,9 +540,11 @@ export const services: Service[] = [
     shortName: "Hotels",
     category: "Commercial",
     eyebrow: "EVERY ROOM SHAPES THE EXPERIENCE",
-    headline: "Guest-ready begins with the details.",
+    headline: "Hotel inspection & snagging in Dubai",
+    tagline: "Guest-ready begins with the details.",
+    seoTitle: "Hotel Inspection & Snagging in Dubai & UAE | Halo",
     description:
-      "Hotel inspection and snagging services in the UAE. Agreed assessments of guest rooms, finishes, fixtures and accessible services before opening or refurbishment handover.",
+      "Hotel inspection and snagging in Dubai and the UAE. Agreed checks of guest rooms, finishes, fixtures and accessible services before opening or a refit.",
     image: "inspection/hotel",
     imageAlt: "Inspector checking shower fittings in a hotel guest bathroom",
     intro:
@@ -602,7 +565,9 @@ export const services: Service[] = [
     shortName: "Developers",
     category: "Commercial",
     eyebrow: "A MORE ORGANISED HANDOVER",
-    headline: "Turn a punch list into a better handover.",
+    headline: "Developer snagging & inspection services in Dubai",
+    tagline: "Turn a punch list into a better handover.",
+    seoTitle: "Developer Snagging & Inspection Services in Dubai | Halo",
     description:
       "Developer snagging and inspection services in Dubai and the UAE. Structured defect reporting for apartments, villas and multi-unit handover programmes.",
     image: "inspection/developer",
@@ -625,7 +590,8 @@ export const services: Service[] = [
     shortName: "Maintenance",
     category: "Commercial",
     eyebrow: "PLAN MAINTENANCE WITH A CLEARER PICTURE",
-    headline: "Spot the issues. Set the priorities.",
+    headline: "Commercial maintenance inspection in Dubai",
+    tagline: "Spot the issues. Set the priorities.",
     description:
       "Commercial maintenance inspections in the UAE. Condition assessments that help owners and managers prioritise accessible defects and planned maintenance.",
     image: "inspection/commercial-maintenance",
@@ -663,7 +629,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "A closer look at your Marina home.",
     description:
-      "Property inspection and apartment snagging in Dubai Marina. Independent handover, pre-purchase and re-inspection services from Halo.",
+      "Property inspection and apartment snagging in Dubai Marina. Independent handover, pre-purchase and re-inspection reports with photos from Halo.",
     intro:
       "Apartment living in Dubai Marina puts comfort, glazing and well-performing cooling systems at the centre of everyday life.",
     details: [
@@ -684,7 +650,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "High expectations. Careful inspections.",
     description:
-      "Property inspections and snagging in Downtown Dubai. Handover and resale apartment assessments with clear photographic reports.",
+      "Property inspection and snagging in Downtown Dubai. Independent handover and resale apartment assessments with clear photographic defect reports.",
     intro:
       "From a new apartment handover to a resale purchase, an independent inspection helps you understand a Downtown property beyond the view.",
     details: [
@@ -705,7 +671,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Exceptional surroundings. Essential checks.",
     description:
-      "Property inspection and snagging on Palm Jumeirah. Independent condition assessments for apartments and villas before purchase or handover.",
+      "Property inspection and snagging on Palm Jumeirah. Independent condition reports for apartments and villas before purchase or handover.",
     intro:
       "Palm Jumeirah properties range from waterfront apartments to large villas, and the inspection scope should reflect the property itself.",
     details: [
@@ -726,7 +692,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Your next home or business space, understood.",
     description:
-      "Property inspections in Business Bay, Dubai. Apartment snagging, resale assessments and commercial handover checks by Halo.",
+      "Property inspection and snagging in Business Bay, Dubai. Apartment handover snagging, resale assessments and commercial handover checks by Halo.",
     intro:
       "Business Bay combines residential towers with commercial spaces. We adapt the assessment to how your property will be used.",
     details: [
@@ -747,7 +713,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Beachside living. A clearer property picture.",
     description:
-      "Apartment inspections and property snagging in JBR, Dubai. Pre-purchase, handover and pre-move-in condition reports.",
+      "Property inspection and apartment snagging in JBR, Dubai. Independent pre-purchase, handover and pre-move-in condition reports with photos.",
     intro:
       "For a JBR apartment, the everyday details matter just as much as the setting: cooling, water flow, windows and fitted finishes.",
     details: [
@@ -768,7 +734,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Every space deserves the same attention.",
     description:
-      "Villa inspections in Emirates Hills, Dubai. Independent pre-purchase and condition assessments of interiors and agreed accessible external areas.",
+      "Villa inspection in Emirates Hills, Dubai. Independent pre-purchase and condition assessments of interiors and agreed accessible external areas.",
     intro:
       "Large villas call for a carefully defined inspection scope, allowing enough time for interiors, accessible external areas and installed systems.",
     details: [
@@ -789,7 +755,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Old character. New confidence.",
     description:
-      "Property inspections in Jumeirah, Dubai. Villa condition assessments, renovation checks and pre-purchase inspection services.",
+      "Property inspection in Jumeirah, Dubai. Independent villa condition assessments, post-renovation checks and pre-purchase inspections from Halo.",
     intro:
       "Jumeirah's established homes and renovated properties benefit from an inspection that considers both visible condition and completed alterations.",
     details: [
@@ -810,7 +776,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "A family home, checked with care.",
     description:
-      "Villa and townhouse inspections in Arabian Ranches, Dubai. Pre-purchase, handover, DLP and maintenance condition checks.",
+      "Villa and townhouse inspection in Arabian Ranches, Dubai. Independent pre-purchase, handover, DLP and maintenance condition checks by Halo.",
     intro:
       "Whether you are buying an established villa or receiving a new home, a clear condition report helps you plan your next step.",
     details: [
@@ -831,7 +797,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Your next chapter, properly checked.",
     description:
-      "Property inspections and snagging in Dubai Hills Estate. Apartment and villa handover, pre-purchase and DLP checks.",
+      "Property inspection and snagging in Dubai Hills Estate. Independent apartment and villa handover, pre-purchase and DLP checks with photo reports.",
     intro:
       "Dubai Hills Estate includes apartments, townhouses and villas. Each needs a scope matched to its layout and handover stage.",
     details: [
@@ -852,7 +818,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Apartment or office. Start with the condition.",
     description:
-      "Property inspections in JLT, Dubai. Apartment snagging and commercial-unit condition assessments with independent reports.",
+      "Property inspection and snagging in JLT, Dubai. Apartment handover snagging and commercial unit condition assessments with independent reports.",
     intro:
       "JLT's mix of residential and office towers makes clear unit-level inspection scope especially useful.",
     details: [
@@ -873,7 +839,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "See your villa's condition more clearly.",
     description:
-      "Villa inspections in The Meadows, Dubai. Independent pre-purchase, pre-listing and maintenance condition reports.",
+      "Villa inspection in The Meadows, Dubai. Independent pre-purchase, pre-listing and maintenance condition reports for established family villas.",
     intro:
       "Established villas need a careful look at their present condition, particularly where maintenance or refurbishment has changed the property.",
     details: [
@@ -894,7 +860,7 @@ export const locations: Location[] = [
     region: "Dubai",
     headline: "Small details make a home work better.",
     description:
-      "Villa and townhouse inspections in The Springs, Dubai. Pre-purchase, pre-move-in and renovation assessment services.",
+      "Villa and townhouse inspection in The Springs, Dubai. Independent pre-purchase, pre-move-in and post-renovation condition reports from Halo.",
     intro:
       "Before moving into a Springs home, an independent assessment can help identify the repairs and condition concerns worth addressing first.",
     details: [
@@ -915,7 +881,7 @@ export const locations: Location[] = [
     region: "Other emirates",
     headline: "Independent inspection. Across Abu Dhabi.",
     description:
-      "Property inspections and snagging in Abu Dhabi. Halo provides agreed handover, pre-purchase and commercial condition assessments.",
+      "Property inspection and snagging in Abu Dhabi. Halo provides agreed handover, pre-purchase and commercial condition assessments with photo reports.",
     intro:
       "Halo offers property inspection appointments in Abu Dhabi, with the visit planned around your property type, location and access requirements.",
     details: [
@@ -936,7 +902,7 @@ export const locations: Location[] = [
     region: "Other emirates",
     headline: "A clearer view of your Sharjah property.",
     description:
-      "Property inspection and snagging in Sharjah. Independent apartment, villa and commercial condition reports from Halo.",
+      "Property inspection and snagging in Sharjah. Independent apartment, villa and commercial condition reports with photographs and defect locations.",
     intro:
       "From a new apartment to an established villa, our Sharjah appointments are planned around the accessible property and the reason for your inspection.",
     details: [
@@ -957,7 +923,7 @@ export const locations: Location[] = [
     region: "Other emirates",
     headline: "Know your property before your next step.",
     description:
-      "Property inspections and snagging in Ajman. Handover and resale condition assessments for apartments and villas.",
+      "Property inspection and snagging in Ajman. Independent handover and resale condition assessments for apartments and villas, with photo reports.",
     intro:
       "An Ajman property inspection gives you an independent record of the accessible condition before handover, purchase or moving in.",
     details: [
@@ -978,7 +944,7 @@ export const locations: Location[] = [
     region: "Other emirates",
     headline: "Your Fujairah property, independently assessed.",
     description:
-      "Property inspection services in Fujairah. Agreed residential and commercial condition checks with photographic defect reporting.",
+      "Property inspection in Fujairah. Agreed residential and commercial condition checks with photographic defect reporting from Halo.",
     intro:
       "Arrange an independent condition assessment in Fujairah with a scope matched to your property and access arrangements.",
     details: [
@@ -999,7 +965,7 @@ export const locations: Location[] = [
     region: "Other emirates",
     headline: "From handover to home. With a clearer picture.",
     description:
-      "Property inspections and snagging in Ras Al Khaimah. Apartment, villa and agreed commercial condition checks from Halo.",
+      "Property inspection and snagging in Ras Al Khaimah. Independent apartment, villa and agreed commercial condition checks with photo reports.",
     intro:
       "For a Ras Al Khaimah handover or resale property, an inspection helps you understand visible condition and available systems before proceeding.",
     details: [
@@ -1020,7 +986,7 @@ export const locations: Location[] = [
     region: "Other emirates",
     headline: "Careful checks for your next property decision.",
     description:
-      "Property inspections in Umm Al Quwain. Residential snagging, pre-purchase and agreed commercial condition assessments.",
+      "Property inspection and snagging in Umm Al Quwain. Independent residential handover snagging, pre-purchase and agreed commercial assessments.",
     intro:
       "Halo arranges inspection visits in Umm Al Quwain for owners and buyers who need a practical, independent record of property condition.",
     details: [
@@ -1193,36 +1159,41 @@ export const allPaths = [
 ];
 export const legacyRedirects: Record<string, string> = legacyRedirectMap;
 
+/** Drop the " | Halo" suffix when it would push a title past 60 characters. */
+function fitTitle(title: string) {
+  return title.length > 60 && title.endsWith(" | Halo") ? title.slice(0, -7) : title;
+}
+
 export function pageInfo(path: string): { title: string; description: string } {
   const archivePage = archivePageFromPath(path, blogPosts.length);
   if (archivePage === 1) return blogArchive;
   if (archivePage) return {
     title: `${blogArchive.title} | Page ${archivePage}`,
-    description: `Page ${archivePage} of Halo Property Inspection’s guides for Dubai property buyers and owners.`,
+    description: `Page ${archivePage} of Halo Property Inspection’s guides for Dubai property buyers and owners: snagging, handover and pre-purchase checks.`,
   };
   const post = blogPosts.find(({ slug }) => `/blog/${slug}` === path);
-  if (post) return { title: post.title, description: post.description };
+  if (post) return { title: "metaTitle" in post ? (post.metaTitle as string) : post.title, description: post.description };
   const project = projects.find((p) => `/projects/${p.slug}` === path);
   if (project) return {
-    title: `${project.title} | ${project.category.replace(/\b[a-z]/g, (c) => c.toUpperCase())} Project | Halo`,
-    description: `Explore Halo’s inspection at ${project.title}. ${project.description} View selected photographs${project.videos.length ? " and the project film" : " from the visit"}.`,
+    title: fitTitle(`${project.title} | ${project.category.replace(/\b[a-z]/g, (c) => c.toUpperCase())} Project | Halo`),
+    description: `${project.description} Photos${project.videos.length ? " and a film" : ""} from Halo’s ${project.category.toLowerCase()} in ${project.community}.`,
   };
   const s = services.find((s) => `/${s.slug}` === path);
   if (s)
     return {
-      title: s.seoTitle ?? `${s.name} in Dubai & UAE | Halo`,
+      title: fitTitle(s.seoTitle ?? `${s.name} in Dubai & UAE | Halo`),
       description: s.description,
     };
   const l = locations.find((l) => `/locations/${l.slug}` === path);
   if (l)
     return {
-      title: `Property Inspection & Snagging in ${l.name} | Halo`,
+      title: fitTitle(`Property Inspection & Snagging in ${l.name} | Halo`),
       description: l.description,
     };
   const p = partnerships.find((p) => `/partnerships/${p.slug}` === path);
   if (p)
     return {
-      title: `Inspection Partnerships for ${p.name} | Halo`,
+      title: `Inspection Partnerships for ${p.name.replace(/\b[a-z]/g, (c) => c.toUpperCase())} | Halo`,
       description: p.description,
     };
   const info: Record<string, { title: string; description: string }> = {
@@ -1231,7 +1202,7 @@ export function pageInfo(path: string): { title: string; description: string } {
       description: "Explore Halo property inspection projects across Dubai. View selected photographs and project films from Palm Jumeirah, Nad Al Sheba, Mudon and more.",
     },
     "/": {
-      title: "Property Inspection & Snagging in Dubai, UAE | Halo",
+      title: "Property Inspection & Snagging Company in Dubai | Halo",
       description:
         "Independent property inspection and snagging in Dubai and across the UAE. Certified engineers, 300+ checks and clear photographic reports. Get a Halo quote.",
     },

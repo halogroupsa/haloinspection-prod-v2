@@ -4,6 +4,9 @@ import { IS_PRODUCTION_SITE } from "@/lib/deployment";
 import { blogPosts, postUpdatedAt } from "@/lib/blog-posts";
 export const dynamic = "force-static";
 const latestPostDate = blogPosts.map(postUpdatedAt).sort().at(-1);
+// Date of the last content change to the service, location and company pages.
+// Update it whenever those pages change; guides use their own dates.
+const CONTENT_UPDATED = "2026-12-18";
 
 function blogDate(path: string) {
   const post = blogPosts.find(({ slug }) => `/blog/${slug}` === path);
@@ -17,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}${path}`,
     lastModified: new Date(
       blogDate(path) ??
-        (path === "/" || path === "/inspection-tools" ? "2026-10-13" : "2026-10-12"),
+        (path.includes("policy") || path.includes("terms") ? "2026-10-12" : CONTENT_UPDATED),
     ),
     changeFrequency:
       path.includes("policy") || path.includes("terms")

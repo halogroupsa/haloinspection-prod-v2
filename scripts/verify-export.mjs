@@ -31,17 +31,13 @@ const expected = [
   "/services/pre-purchase",
   "/services/handover",
   "/services/pre-listing",
-  "/services/residential/handover",
   "/services/apartment",
   "/services/villa",
   "/services/residential/dlp-inspection",
   "/services/residential/energy-efficiency",
   "/services/residential/post-renovation",
-  "/services/residential/pre-listing",
   "/services/residential/pre-move-in",
-  "/services/residential/pre-purchase",
   "/services/secondary-inspection",
-  "/services/residential/snagging-defect",
   "/services/commercial/commercial-inspection",
   "/services/hotel",
   "/services/developer",
@@ -85,7 +81,7 @@ const sitemap = await readFile(resolve(root, "sitemap.xml"), "utf8");
 const sitemapURLs = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(
   (m) => m[1],
 );
-assert.equal(expected.length, 72);
+assert.equal(expected.length, 68);
 assert.equal(sitemapURLs.length, production ? expected.length : 0);
 for (const path of expected) {
   const html = await readFile(

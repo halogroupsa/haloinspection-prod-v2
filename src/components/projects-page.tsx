@@ -21,7 +21,8 @@ export function ProjectsPage() {
           <Breadcrumbs items={[{ name: "Projects" }]} />
           <div className={styles.heroCopy}>
             <Eyebrow>OUR INSPECTION PROJECTS</Eyebrow>
-            <h1>A closer look.<br /><span>A clearer picture.</span></h1>
+            <h1>Property inspection projects{" "}<br /><span>in Dubai.</span></h1>
+            <p className="hero-tagline">A closer look. A clearer picture.</p>
             <p>Beautiful spaces. The details that matter. Explore a selection of Halo inspections through the lens of our team.</p>
             <a className="button button-light" href="#projects">Explore our projects <Icon name="arrow" /></a>
           </div>

@@ -76,7 +76,7 @@ export function BlogPostPage({ post }: { post: BlogPost }) {
             url,
             datePublished: post.publishedAt,
             dateModified: updatedAt,
-            inLanguage: "en",
+            inLanguage: "en-AE",
             image: `${SITE_URL}/images/${post.image}.webp`,
             author: { "@type": "Person", name: author, worksFor: { "@id": `${SITE_URL}/#business` } },
             publisher: { "@id": `${SITE_URL}/#business` },

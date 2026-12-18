@@ -1,6 +1,6 @@
 export const blogArchive = {
   title: "Property Inspection Guides",
-  description: "Practical guides for Dubai property buyers and owners preparing for an independent inspection.",
+  description: "Practical guides for Dubai property buyers and owners: handover snagging, pre-purchase checks, developer repairs and reading an inspection report.",
 };
 
 // Byline shown on every guide unless a post sets its own `author`.
@@ -10,6 +10,8 @@ export const blogPosts = [
   {
     slug: "developer-defect-repairs-after-handover-dubai",
     title: "After handover in Dubai: which defects the developer still has to repair",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "Which Defects Must a Dubai Developer Fix After Handover?",
     description: "Find out which defects a Dubai developer must still fix after handover, how long each period runs and how to keep a defect log that gets repairs done.",
     publishedAt: "2026-12-15",
     image: "inspection/dlp-inspection",
@@ -63,6 +65,8 @@ export const blogPosts = [
   {
     slug: "dubai-rental-move-in-condition-record",
     title: "Moving into a Dubai rental: how to record the condition and protect your deposit",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "Dubai Rental Move-In Condition Record: Protect Your Deposit",
     description: "Record a Dubai rental's condition on move-in day with photos, meter readings and a signed note so a deposit discussion at move-out is based on evidence.",
     publishedAt: "2026-12-15",
     image: "inspection/pre-move-in",
@@ -114,6 +118,8 @@ export const blogPosts = [
   {
     slug: "home-still-warm-with-ac-running-dubai",
     title: "Why a Dubai home can stay warm with the AC running, and what to check first",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "Dubai Home Still Warm With the AC On? What to Check First",
     description: "Find out why a Dubai apartment or villa stays warm with the AC on. Simple checks to do first, readings to note and when to call a technician or an inspector.",
     publishedAt: "2026-12-15",
     image: "inspection/energy-efficiency",
@@ -164,6 +170,8 @@ export const blogPosts = [
   {
     slug: "check-renovation-before-final-payment-dubai",
     title: "Before the final renovation payment: a room-by-room walk-through for Dubai homes",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "Before the Final Renovation Payment: A Dubai Room Checklist",
     description: "Walk through a finished renovation in Dubai before the last payment. Check wet areas, joinery, electrics and AC, and collect the documents you'll need later.",
     publishedAt: "2026-12-15",
     image: "inspection/post-renovation",
@@ -217,6 +225,8 @@ export const blogPosts = [
   {
     slug: "read-property-inspection-report-photo-location-dubai",
     title: "How to read a property inspection finding with a photo and a location",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "How to Read a Property Inspection Finding: Photo & Location",
     description: "Read a Dubai property inspection report by matching the photo, exact location, priority and follow-up owner. See a worked example from an apartment viewing.",
     publishedAt: "2026-11-30",
     image: "inspection/comprehensive-review",
@@ -318,6 +328,8 @@ export const blogPosts = [
   {
     slug: "inspect-a-vacant-apartment-before-buying-dubai",
     title: "What to check before buying a Dubai apartment that has been empty for months",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "Buying a Dubai Apartment Empty for Months? What to Check",
     description: "Plan a pre-purchase inspection for a vacant Dubai apartment. Confirm utility access, look for old moisture clues and record what needs a follow-up.",
     publishedAt: "2026-11-27",
     image: "inspection/residential-pre-purchase",
@@ -352,6 +364,8 @@ export const blogPosts = [
   {
     slug: "property-snagging-before-handover-dubai",
     title: "What a handover inspection can confirm before taking the keys",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "What a Handover Inspection Can Confirm Before the Keys",
     description: "Prepare for property snagging in Dubai. Learn what a handover inspection can check, how to record defects and what to ask the developer to revisit.",
     publishedAt: "2026-11-26",
     image: "inspection/handover",
@@ -361,7 +375,7 @@ export const blogPosts = [
       href: "/services/handover",
       label: "handover and snagging inspection"
     },
-    alsoFor: ["/services/residential/handover", "/services/residential/snagging-defect"],
+    alsoFor: ["/services/handover"],
     reference: {
       href: "https://www.ecm.ae/wp-content/uploads/2023/06/Handover-Factsheet.pdf",
       label: "Emaar’s example handover factsheet"
@@ -407,6 +421,8 @@ export const blogPosts = [
   {
     slug: "villa-viewing-checklist-dubai",
     title: "A pre-purchase walk-through checklist for a Dubai villa you plan to renovate",
+    // Shorter title for search results; the page keeps the full headline.
+    metaTitle: "Villa You Plan to Renovate? A Pre-Purchase Checklist",
     description: "Use your villa viewing to record visible concerns, request access and prepare for a pre-purchase inspection before planning a renovation.",
     publishedAt: "2026-11-25",
     image: "inspection/villa",

@@ -34,22 +34,37 @@ export function Breadcrumbs({
   );
 }
 
+/** Stars for a rating such as "4.5": full stars, then dimmed ones. */
+export function RatingStars({ rating }: { rating: string }) {
+  const full = Math.floor(Number(rating));
+  return (
+    <span className="stars" aria-label={`${rating} out of 5 stars`}>
+      {"★".repeat(full)}
+      {full < 5 ? <span className="stars-dim">{"★".repeat(5 - full)}</span> : null}
+    </span>
+  );
+}
+
 export function ReviewBadge() {
   return (
-    <div className="review-badge">
+    <a
+      className="review-badge"
+      href={BUSINESS.googleProfile}
+      target="_blank"
+      rel="noopener"
+      aria-label={`${BUSINESS.googleRating} out of 5 on Google from ${BUSINESS.googleReviewCount} reviews. Opens the Google listing.`}
+    >
       <span className="google-g" aria-hidden="true">
         G
       </span>
       <div>
-        <span className="stars" aria-label="4.9 out of 5 stars">
-          ★★★★★
-        </span>
+        <RatingStars rating={BUSINESS.googleRating} />
         <span>
-          <strong>4.9</strong> on Google{" "}
-          <span className="muted">· 150+ reviews</span>
+          <strong>{BUSINESS.googleRating}</strong> on Google{" "}
+          <span className="muted">· {BUSINESS.googleReviewCount} reviews</span>
         </span>
       </div>
-    </div>
+    </a>
   );
 }
 
@@ -261,6 +276,10 @@ export function FAQSection({
             Talk to our team
             <Icon name="arrow" />
           </Link>
+          <Link href="/faq" className="text-link">
+            All property inspection FAQs
+            <Icon name="arrow" />
+          </Link>
         </div>
         <FAQList items={items} />
       </div>
@@ -275,7 +294,12 @@ export function RelatedServices({
   exclude?: string;
   limit?: number;
 }) {
-  const list = services.filter((s) => s.slug !== exclude).slice(0, limit);
+  // Rotate from the current service so every service page is linked from
+  // others, rather than always showing the first three.
+  const start = Math.max(0, services.findIndex((s) => s.slug === exclude));
+  const list = exclude
+    ? [...services.slice(start + 1), ...services.slice(0, start)].slice(0, limit)
+    : services.slice(0, limit);
   return (
     <section className="section related-section">
       <div className="container">

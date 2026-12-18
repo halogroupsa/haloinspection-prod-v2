@@ -5208,3 +5208,33 @@ html[data-quote-prefill="pending"] [data-prefill-field] {
     box-shadow: none;
   }
 }
+
+/* SEO round, 18 Dec 2026: the H1 names the page; the old slogan sits under it. */
+.hero-tagline {
+  font-weight: 600;
+}
+.page-hero .hero-tagline {
+  font-size: clamp(18px, 1.7vw, 24px);
+  line-height: 1.35;
+  letter-spacing: -0.3px;
+  margin-top: 14px;
+}
+.hero-copy > .hero-tagline {
+  font-size: clamp(20px, 1.9vw, 26px);
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+  margin-top: 16px;
+}
+.hero-band .page-hero-layout .hero-tagline,
+.hero-band .hero-copy > .hero-tagline {
+  color: #fff;
+}
+/* Ratings link to the Google listing they quote. */
+a.review-badge,
+a.hero-rating {
+  color: inherit;
+  text-decoration: none;
+}
+.stars-dim {
+  opacity: 0.35;
+}

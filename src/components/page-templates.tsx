@@ -35,6 +35,7 @@ import { guidesForService } from "@/lib/blog-posts";
 export function PageHero({
   eyebrow,
   title,
+  tagline,
   text,
   image,
   imageAlt,
@@ -45,6 +46,8 @@ export function PageHero({
 }: {
   eyebrow: string;
   title: string;
+  /** A short line under the H1. Keep the H1 itself to what the page is about. */
+  tagline?: string;
   text: string;
   image?: string;
   imageAlt?: string;
@@ -70,6 +73,7 @@ export function PageHero({
           <div>
             <Eyebrow>{eyebrow}</Eyebrow>
             <h1>{title}</h1>
+            {tagline ? <p className="hero-tagline">{tagline}</p> : null}
             <p>{text}</p>
             {cta ? (
               <div className="hero-actions">
@@ -106,7 +110,8 @@ export function ServicePage({ service: s }: { service: Service }) {
       <PageHero
         eyebrow={s.eyebrow}
         title={s.headline}
-        text={details ? s.intro : `${s.name} in Dubai and across the UAE. ${s.intro}`}
+        tagline={s.tagline}
+        text={s.intro}
         image={s.image}
         imageAlt={s.imageAlt}
         breadcrumbs={[
@@ -312,10 +317,12 @@ export function LocationPage({ location: l }: { location: Location }) {
         name={`Property inspection in ${l.name}`}
         faqs={faqs}
         service
+        area={l.region === "Dubai" ? `${l.name}, Dubai` : l.name}
       />
       <PageHero
         eyebrow={`PROPERTY INSPECTION & SNAGGING · ${l.name.toUpperCase()}`}
-        title={l.headline}
+        title={`Property inspection & snagging in ${l.name}`}
+        tagline={l.headline}
         text={l.intro}
         image={l.image}
         breadcrumbs={[
@@ -439,7 +446,8 @@ export function ServicesPage() {
       <PageSchema path="/services" name="Property inspection services" />
       <PageHero
         eyebrow="THE RIGHT CHECK. AT THE RIGHT TIME."
-        title="Every property journey deserves a clearer picture."
+        title="Property inspection services in Dubai & the UAE"
+        tagline="Every property journey deserves a clearer picture."
         text="Independent residential and commercial inspections for the moments that matter. Find the right service for your property and your next step."
         image="inspection-detail"
         breadcrumbs={[{ name: "Services" }]}
@@ -463,7 +471,8 @@ export function LocationsPage() {
       <PageSchema path="/locations" name="Dubai and UAE inspection locations" />
       <PageHero
         eyebrow="DUBAI ROOTS. UAE-WIDE REACH."
-        title="Here for the place you call home."
+        title="Property inspection locations across Dubai & the UAE"
+        tagline="Here for the place you call home."
         text="Property inspection and snagging services across Dubai communities and all seven emirates. Explore your area, then tell us about your property."
         image="dubai"
         breadcrumbs={[{ name: "Locations" }]}
@@ -551,7 +560,8 @@ export function ContactPage() {
       <PageSchema path="/contact" name="Contact Halo Property Inspection" />
       <PageHero
         eyebrow="REAL PEOPLE. CLEAR ANSWERS."
-        title="Let’s talk about your property."
+        title="Contact Halo Property Inspection"
+        tagline="Let’s talk about your property."
         text="A handover coming up, a home you’re considering or a detail that worries you? Tell us what you need and we’ll help you find the next step."
         breadcrumbs={[{ name: "Contact" }]}
         cta="Start your inspection enquiry"
@@ -647,7 +657,8 @@ export function AboutPage() {
       <PageSchema path="/about" name="About Halo Property Inspection" />
       <PageHero
         eyebrow="INDEPENDENT EYES. A HUMAN APPROACH."
-        title="We care about the details. Because you care about the home."
+        title="About Halo Property Inspection"
+        tagline="We care about the details. Because you care about the home."
         text="Halo Property Inspection by Halo Shield LLC helps UAE homeowners, buyers and businesses understand their property's condition, one careful check at a time."
         image="inspector"
         breadcrumbs={[{ name: "About Halo" }]}
@@ -759,7 +770,8 @@ export function CertificationsPage() {
       />
       <PageHero
         eyebrow="TESTED. TRUSTED. PROFESSIONALLY QUALIFIED."
-        title="Confidence starts with the right credentials."
+        title="Licensing & certifications"
+        tagline="Confidence starts with the right credentials."
         text="Halo’s company credentials bring professional standards to your property inspection. Explore our licensing and certification, and request current documents from the team."
         breadcrumbs={[
           { name: "About", href: "/about" },
@@ -859,7 +871,8 @@ export function FAQsPage() {
       />
       <PageHero
         eyebrow="A LITTLE CLARITY BEFORE YOU BOOK"
-        title="Good questions deserve clear answers."
+        title="Property inspection & snagging FAQs"
+        tagline="Good questions deserve clear answers."
         text="What gets checked, when your report arrives and what to arrange before the visit. Find the answers to the questions we hear most."
         breadcrumbs={[{ name: "Frequently asked questions" }]}
         cta=""
@@ -903,7 +916,8 @@ export function PartnershipPage({ slug }: { slug: string }) {
       />
       <PageHero
         eyebrow={`INSPECTION PARTNERSHIPS · ${p.name.toUpperCase()}`}
-        title={p.title}
+        title={`Inspection partnerships for ${p.name.toLowerCase()}`}
+        tagline={p.title}
         text={p.intro}
         image={p.image}
         breadcrumbs={[
