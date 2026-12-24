@@ -41,11 +41,16 @@ Watch item: `/blog/property-snagging-before-handover-dubai` has "snagging Dubai"
 | Why a Dubai home can stay warm with the AC running, and what to check first | AC not cooling, warm rooms in summer | Energy efficiency, villa (plus Halo Shield leak detection) |
 | Before the final renovation payment: a room-by-room walk-through for Dubai homes | checking a renovation before signing off | Post-renovation (plus Halo Interiors) |
 
-## Backlog (next 8, in suggested order)
+## New guide (published 24 Dec 2026)
+
+| Guide | Search intent it targets | Supports |
+|---|---|---|
+| From completion notice to keys: how an off-plan handover works in Dubai | process questions before handover | Handover, re-inspection, apartment (plus Havenly furnishing and Halo Interiors) |
+
+## Backlog (next 7, in suggested order)
 
 | Working title | Intent | Supports |
 |---|---|---|
-| Off-plan handover in Dubai: what happens between the completion notice and the keys | process questions before handover | Handover |
 | Snagging vs a pre-purchase inspection: which one does your property need? | comparison | Snagging, pre-purchase |
 | Selling in Dubai: the defects buyers' inspectors notice first | seller prep | Pre-listing |
 | Hairline crack or something more? How to describe a wall crack to a developer | defect explainer | DLP, snagging |

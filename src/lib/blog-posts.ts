@@ -8,6 +8,79 @@ export const defaultAuthor = "Prayag";
 
 export const blogPosts = [
   {
+    slug: "off-plan-completion-notice-to-keys-dubai",
+    title: "From completion notice to keys: how an off-plan handover works in Dubai",
+    metaTitle: "Off-Plan Handover: From Completion Notice to Keys",
+    description: "Received a completion notice for your off-plan home in Dubai? See the usual steps from final payment to keys, and where an independent inspection fits in.",
+    publishedAt: "2026-12-24",
+    image: "inspection/residential-handover",
+    imageAlt: "Inspector checking a kitchen cabinet hinge in a newly completed Dubai apartment",
+    eyebrow: "Buying off-plan",
+    serviceLink: {
+      href: "/services/handover",
+      label: "handover and snagging inspection"
+    },
+    alsoFor: [
+      "/services/apartment",
+      "/services/secondary-inspection"
+    ],
+    reference: {
+      href: "https://www.bayut.com/mybayut/dubai-property-handover/",
+      label: "Bayut’s guide to the Dubai property handover procedure"
+    },
+    sections: [
+      {
+        heading: "The usual order of events",
+        paragraphs: [
+          "Most off-plan handovers in Dubai follow the same broad path. The developer sends a completion or handover notice. You settle what the contract says is due. You, or an inspector you appoint, check the home and submit a list of defects. You sign the handover documents and collect the keys. The title deed is then issued through the developer and the Dubai Land Department.",
+          "The order of the middle steps varies. Some developers want the final payment before they book an inspection, and others allow the visit first. Your notice and your sale and purchase agreement decide it, so read both before you plan anything around a date."
+        ]
+      },
+      {
+        heading: "Read the notice for four things",
+        paragraphs: [
+          "Look for the deadline, the amount due, the inspection arrangements and the documents you need to bring. Put the deadline in your calendar straight away, because service charges or late fees may start to run from the date in the notice rather than the day you collect the keys.",
+          "Ask for a written statement of account before you pay. It should show the remaining instalment and every other charge as a separate line. If a figure does not match your agreement, query it in writing and keep the reply. For anything you dispute, speak to a legal adviser. This guide covers the practical side only."
+        ]
+      },
+      {
+        heading: "Ask about the inspection on day one",
+        paragraphs: [
+          "Inspection slots fill up when a whole tower hands over in the same month. As soon as the notice arrives, ask the developer three questions. Can an independent inspector attend? How long is the visit? Will water, power and cooling be running on the day?",
+          "The last one matters more than people expect. Without power, nobody can test sockets, lights or the AC. Without water, a slow drain or a weeping joint stays hidden. If a service is not live, ask when it will be and whether you can return to check those items. Our guide to [what a handover inspection can confirm](/blog/property-snagging-before-handover-dubai) explains what is realistic in one visit."
+        ]
+      },
+      {
+        heading: "Compare the home with what you bought",
+        paragraphs: [
+          "Snagging looks for defects. You also need to check that the home matches the agreement. Take the unit plan, the specification and any written upgrades with you. Confirm the layout, the parking bay, the storage unit and the appliances listed in the contract.",
+          "Keep the two lists apart. A chipped tile is a defect to repair. A different worktop from the one in your specification is a contract question, and it is easier to resolve when it is not buried at line 46 of a snag list."
+        ]
+      },
+      {
+        heading: "Submit the list, then agree what happens next",
+        paragraphs: [
+          "Send the report through the channel the developer names, and ask for a reference number and target dates. Find out whether repairs will be done before you take the keys or afterwards, and who gives the contractor access if it is afterwards.",
+          "Book a [re-inspection against the original list](/services/secondary-inspection) once the developer says the work is finished. Checking each repair against the first photo takes far less time than starting again from memory."
+        ]
+      },
+      {
+        heading: "Before you sign for the keys",
+        paragraphs: [
+          "Read what you are signing. Some handover forms include a line saying you accept the condition of the unit. If items are still open, ask how they will be recorded on the form or in an attached list, and keep a signed copy.",
+          "Count what you receive: keys, access cards, parking remotes, appliance manuals and warranty papers. Photograph the electricity and water meters on the day. Then ask when the title deed will be issued and who submits the application, so you are not chasing it months later."
+        ]
+      },
+      {
+        heading: "The first weeks after handover",
+        paragraphs: [
+          "Activate the utilities and district cooling if your building uses it, then run everything properly. Some faults only appear once a home is lived in, so keep a dated record from the first day. Our guide to [defects the developer still has to repair after handover](/blog/developer-defect-repairs-after-handover-dubai) explains the warranty periods and how to keep a log.",
+          "It also helps to hold back large furniture until the main repairs are done, because a wardrobe in front of a damp wall slows everyone down. When you are ready, Havenly’s [checklist for furnishing an apartment](https://havenly.ae/blog/apartment-furnishing-checklist-dubai/) covers what to order first. If you want to change the layout or finishes before moving in, talk to a [renovation contractor](https://halo.ae/services/apartment-renovation-dubai) after the snag list is closed, so new work does not get mixed up with the developer’s repairs."
+        ]
+      }
+    ]
+  },
+  {
     slug: "developer-defect-repairs-after-handover-dubai",
     title: "After handover in Dubai: which defects the developer still has to repair",
     // Shorter title for search results; the page keeps the full headline.
@@ -390,7 +463,7 @@ export const blogPosts = [
       {
         heading: "Book around the developer’s access window",
         paragraphs: [
-          "When the handover email arrives, ask whether an independent inspector can attend, how much time the visit allows and who can open any service areas. Check whether water and power will be available and ask how the developer wants the snag list submitted. Book the visit once those details are clear.",
+          "When the handover email arrives, ask whether an independent inspector can attend, how much time the visit allows and who can open any service areas. If you are not sure where the visit sits in the process, see [the steps from completion notice to keys](/blog/off-plan-completion-notice-to-keys-dubai). Check whether water and power will be available and ask how the developer wants the snag list submitted. Book the visit once those details are clear.",
           "Send the inspector the unit plan and any finishes or upgrades you agreed in writing. Highlight the items you are unsure about. A wardrobe door scraping the frame is a defect to record. A different worktop finish is easier to discuss if you have the agreed specification beside the photograph."
         ]
       },
